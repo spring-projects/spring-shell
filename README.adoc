@@ -158,4 +158,4 @@ $>./mvnw antora -pl spring-shell-docs
 After running the command, you can view the site for this branch in `spring-shell-docs/target/site`.
 
 == License
-Spring Shell is Open Source software released under the https://www.apache.org/licenses/LICENSE-2.0.html[Apache 2.0 license].
+Spring Shell is Open Source software released under the https://www.apache.org/licenses/LICENSE-2.0.html[Apache 2.0 license], see link:LICENSE[LICENSE].
